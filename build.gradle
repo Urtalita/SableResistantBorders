@@ -40,6 +40,11 @@ neoForge {
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }
 
+        client2 {
+            client()
+            programArguments.addAll '--username', 'Player2'
+        }
+
         server {
             server()
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
@@ -161,6 +166,8 @@ dependencies {
         exclude(group: "curse.maven") // Pulls in a old version of journey map which is for forge
     }
 
+    implementation "maven.modrinth:oWaK0Q19:demX2roU"
+
     /*
     jarJar(api("dev.ryanhcode.sable-companion:sable-companion-common-${project.minecraft_version}:[${project.sable_companion_version},)")) {
         version {
@@ -172,7 +179,7 @@ dependencies {
 
     compileOnly("xaero.lib:xaerolib-neoforge-1.21:1.0.42")
     compileOnly("curse.maven:xaeros-world-map-317780:7401095")
-    implementation "curse.maven:create-connected-947914:8221350"
+    //implementation "curse.maven:create-connected-947914:8221350"
 }
 // This block of code expands all declared replace properties in the specified resource targets.
 // A missing property will result in an error. Properties are expanded using ${} Groovy notation.

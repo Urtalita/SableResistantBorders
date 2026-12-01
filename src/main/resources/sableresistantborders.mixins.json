@@ -4,6 +4,9 @@
   "package": "org.portality.sableresistantborders.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "ElevatorPulleyBlockEntityMixin",
+    "ItemEntityMixin",
+    "SequencedGearshiftMixin"
   ],
   "client": [
   ],
